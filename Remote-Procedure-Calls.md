@@ -30,4 +30,5 @@ Currently, RPC Events are the only form of RPCs in the Fusion marrow integration
      * Boolean
      * Float
      * String
+
 This will allow you to sync variables on all clients in a server, making multiplayer logic much easier to create.
