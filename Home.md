@@ -20,7 +20,7 @@ This page is currently lacking, but in the future will contain documentation for
      * You can also download these in-game from the Fusion BoneMenu -> Downloading tab by clicking "Download Fusion Content" and "Download Fusion Cosmetics", if your mod.io code is setup with the in-game mod.io menu.
 7. You're ready to launch the game!
 
-### Quest (Meta Quest 2, Meta Quest 3)
+### Standalone (Meta Quest 2, Meta Quest 3)
 > LemonLoader is not currently updated to the version of MelonLoader that Fusion requires (v0.6.4).
 > This means that Fusion and other code mods currently do not work on Quest.
 
