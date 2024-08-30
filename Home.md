@@ -4,8 +4,9 @@ This page is currently lacking, but in the future will contain documentation for
 
 ## Installation
 ### PCVR (Steam, Meta PC)
-1. Make sure that you are on BONELAB Patch #5.
+1. Make sure that you are on BONELAB Patch #6.
      * This is currently the default version on all platforms ("none" on Steam, or "live" on Meta).
+     * If the game has updated past this patch, then the mod will *not* work! In that case, please wait for the mod to update.
 2. Install MelonLoader v0.6.4 onto your copy of BONELAB.
      * You can find installation instructions for MelonLoader [here](https://melonwiki.xyz/#/?id=automated-installation).
 3. Install BoneLib 3.1.0+ from [here](https://thunderstore.io/c/bonelab/p/gnonme/BoneLib/).
