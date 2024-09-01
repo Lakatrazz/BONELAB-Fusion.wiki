@@ -2,7 +2,7 @@ Remote Procedure Calls are a standard method to allow you to call functions on o
 # RPC Event
 RPC Event is the most basic form of synchronization. Let's take a look at it in the editor:
 
-![RPC Event Script](https://i.imgur.com/t7tUfMv.png)
+![RPC Event Script](https://i.imgur.com/BG5gJWy.png)
 
 * Target
      * You can choose between either Server or Clients. When the event is activated, a message will be sent to the target. Only the server can send messages to the Clients, but anyone can send a message to the Server. Once they receive the message, the "On Event Received" UltEvent will activate.
