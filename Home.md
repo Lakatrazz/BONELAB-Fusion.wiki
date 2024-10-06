@@ -22,8 +22,7 @@ This page is currently lacking, but in the future will contain documentation for
 7. You're ready to launch the game!
 
 ### Standalone (Meta Quest 2, Meta Quest 3)
-> LemonLoader is not currently updated to the version of MelonLoader that Fusion requires (v0.6.4).
-> This means that Fusion and other code mods currently do not work on Quest.
+> Fusion is not currently updated to support LemonLoader 0.6.5. Please wait for the next update!
 
 ## Source Code Setup
 > NOTE: This is not for early access to unreleased versions! Its for contributing to the mod through bug fixes or new features!
