@@ -9,7 +9,8 @@ RPC Event is the most basic form of synchronization. Let's take a look at it in 
 * Channel
      * You can choose between the Reliable and Unreliable channels. By default the script is Reliable, which means it is guaranteed to be sent. This is good for important events that need to happen, such as an animation trigger. However, it requires extra bandwidth and performance. For events that are not as important, such as particle effects or sounds, Unreliable is preferable. Unreliable does not guarantee the message will be sent and received.
 * Requires Ownership
-     * This only applies to RPC Events on spawnable or synced objects. If this is checked, the person invoking the RPC Event will need to have "ownership" of the object in order to send a message. Ownership is usually obtained when the user grabs, hits, or interacts with the object. If the user does not have ownership, the event will not send.
+     * This mainly applies to RPC Events on spawnable or synced objects. If this is checked, the person invoking the RPC Event will need to have "ownership" of the object in order to send a message. Ownership is usually obtained when the user grabs, hits, or interacts with the object. If the user does not have ownership, the event will not send.
+          * If enabled on an object that is not a spawnable or synced object, then the server host has ownership.
 * On Event Received Holder
      * This is a slot for an UltEventHolder, which contains the main logic for the RPC Event. The UltEvent is called on the target's game when another user invokes the RPC Event. If you do not know much about UltEvents, it is recommended to learn the basics first.
 
