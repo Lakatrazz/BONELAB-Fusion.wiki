@@ -24,12 +24,33 @@ Once invoked, a "bool" will be returned. This is a True or False value indicatin
 
 Afterwards, the message will be received on the target's game, and the "On Event Received" UltEventHolder will be called. You can fill this event out to dictate what happens on the target's game.
 
-# Future
-Currently, RPC Events are the only form of RPCs in the Fusion marrow integration. However, eventually there will be:
-* Variable Synchronization
-     * Integer
-     * Boolean
-     * Float
-     * String
+# RPC Variables
+RPC Variables are similar to RPC Events, except they allow you to sync state instead of one time events. Let's take a look at an RPC Int:
 
-This will allow you to sync variables on all clients in a server, making multiplayer logic much easier to create.
+![RPC Int](https://i.imgur.com/buFsWBV.png)
+
+* Requires Ownership
+    * Similar to RPC Events, this only applies on spawnable or synced objects. This makes it so that only the owner of the object can change the variable.
+
+* On Variable Changed Holder
+    * This UltEventHolder is invoked on all clients when the variable is changed. This allows you to get the latest value of the RPC Variable when it is updated.
+
+In order to make full use out of RPC Variables, you can call the following functions:
+
+![RPC Int Functions](https://i.imgur.com/rIxdxpa.png)
+
+* GetLatestValue
+    * Gets the latest value that the RPC Variable is set to. This allows you to actually use the variable's value in your UltEvents.
+
+* SetValue
+    * Sets the value of the RPC Variable. Returns a bool which is True if the set was successful, and False if not. This action will fail if Requires Ownership is on and the user setting the variable does not have ownership, or if it is off and the user is not the server host.
+
+Currently, there are five RPC Variables:
+
+* RPC Int
+* RPC Float
+* RPC Bool
+* RPC String
+* RPC Vector3
+
+Once you take full advantage of these, you can create very powerful synced mods without ever exiting the Marrow SDK.
