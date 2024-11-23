@@ -13,12 +13,15 @@ To add a Gamemode Marker, simply add the component to an empty GameObject. You w
 
 If you would like to set a specific team for the marker, click "Add LifeCycleEvents". Then, your marker should look like this:
 
-![Marker Setup](https://i.imgur.com/Y1dv2sH.png)
+![Marker Setup](https://i.imgur.com/TpYHg8V.png)
 
 The LifeCycleEvent is used by Fusion to inject the team reference, so you can ignore it.
 If you have referenced the Fusion Content pallet, you can use the following team BoneTags:
-* Team LavaGang (Barcode: Lakatrazz.FusionContent.BoneTag.TeamLavaGang)
-* Team Sabrelake (Barcode: Lakatrazz.FusionContent.BoneTag.TeamSabrelake)
+
+* Lakatrazz.FusionContent.BoneTag.TeamLavaGang
+* Lakatrazz.FusionContent.BoneTag.TeamSabrelake
+
+To use the BoneTag, copy the barcode into the Team Tag field.
 If making a custom Gamemode with the code SDK, you can use your own BoneTags.
 
 # Gamemode Crate Spawners
