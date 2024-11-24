@@ -22,6 +22,27 @@ In order to set the team of the marker, you can use the following buttons:
 
 If making a custom Gamemode with the code SDK, you can copy your own BoneTag into the Team Tag field.
 
+# Gamemode Team Settings
+If you want to change the name or logo of a team, you can use Gamemode Team Settings.
+
+### Adding Gamemode Team Settings
+Similar to a Gamemode Marker, add the Gamemode Team Settings to an empty GameObject, then click "Add LifeCycleEvents". Once done, the script should look like this:
+
+![Team Setup](https://i.imgur.com/kvOnJi2.png)
+
+Once you click either "Add Team LavaGang" or "Add Team Sabrelake", the "Team Overrides" field should add it like so:
+
+![Team LavaGang](https://i.imgur.com/DJpSEo0.png)
+
+To add overrides, you can change the following fields:
+
+* Override Name
+    * This changes the display name of the team.
+* Override Logo
+    * This changes the head logo of the team.
+
+Once setup, as long as Gamemode Team Settings is in your map, your overrides should apply.
+
 # Gamemode Crate Spawners
 You may want weapons, items, or other props to spawn and despawn upon Gamemode start/stop.
 To achieve this functionality, you can use Gamemode Crate Spawners.
