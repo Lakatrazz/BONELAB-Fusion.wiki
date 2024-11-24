@@ -7,22 +7,40 @@ This page contains information for project setup, Marrow SDK integration, docume
 1. Make sure that you are on BONELAB Patch #6.
      * This is currently the default version on all platforms ("none" on Steam, or "live" on Meta).
      * If the game has updated past this patch, then the mod will *not* work! In that case, please wait for the mod to update.
-2. Install MelonLoader v0.6.4 onto your copy of BONELAB.
+2. Install MelonLoader v0.6.4+ onto your copy of BONELAB.
      * You can find installation instructions for MelonLoader [here](https://melonwiki.xyz/#/?id=automated-installation).
-3. Install BoneLib 3.1.0+ from [here](https://thunderstore.io/c/bonelab/p/gnonme/BoneLib/).
-     * The thunderstore page may not be the most recent version, so you can download from the github or use the auto updater that comes with BoneLib.
-4. Download Fusion from [here](https://thunderstore.io/c/bonelab/p/Lakatrazz/Fusion/).
+3. Download Fusion from [here](https://thunderstore.io/c/bonelab/p/Lakatrazz/Fusion/).
      * Make sure to drag the LabFusion.dll file into your MelonLoader Mods folder (next to your game exe) and LabFusionUpdater.dll into your MelonLoader plugins folder (also next to your game exe).
-5. Make sure that you have Steam installed and running, as well as logged in.
+4. Make sure that you have Steam installed and running, as well as logged in.
      * This is required for the mod, even on Oculus PC, as the mod uses Steam Networking to connect you to other players.
      * You may also need SteamVR installed, even though you don't need it running.
-6. Download the Fusion Content mod from mod.io (found [here](https://mod.io/g/bonelab/m/fusion-content)).
+5. Download the Fusion Content mod from mod.io (found [here](https://mod.io/g/bonelab/m/fusion-content)).
      * Optionally, you can also download all of Fusion's official cosmetics from [here](https://mod.io/g/bonelab/m/fusion-cosmetics).
-     * You can also download these in-game from the Fusion BoneMenu -> Downloading tab by clicking "Download Fusion Content" and "Download Fusion Cosmetics", if your mod.io code is setup with the in-game mod.io menu.
-7. You're ready to launch the game!
+     * If you are logged into the mod.io menu in-game, then simply clicking on the Fusion menu button will automatically download the content.
+6. You're ready to launch the game!
 
 ### Standalone (Meta Quest 2, Meta Quest 3)
-> Fusion is not currently updated to support LemonLoader 0.6.5. Please wait for the next update!
+> NOTE: The following install instructions are for the *next* Fusion update, v1.9.0. They do not currently apply, as Quest is not supported in older versions.
+
+1. Make sure that you are on BONELAB Patch #6.
+     * This is currently the "live" version.
+     * If the game has updated past this patch, then the mod will *not* work! In that case, please wait for the mod to update.
+2. Install LemonLoader onto your copy of BONELAB.
+     * You can find installation instructions for LemonLoader [here](https://github.com/LemonLoader/MelonLoader/wiki/Installation).
+3. Download Fusion from [here](https://thunderstore.io/c/bonelab/p/Lakatrazz/Fusion/).
+     * Make sure to drag the LabFusion.dll file into your LemonLoader Mods folder and LabFusionUpdater.dll into your LemonLoader plugins folder.
+4. Make sure you have a suitable laptop, Mac, PC, or other computer.
+     * This computer does not have to be VR ready, or even perform well. As long as it can connect to the internet, it *should* work.
+5. Make sure that you have Steam installed and running on this computer, as well as logged in.
+     * This is required for the mod, as the mod uses Steam Networking to connect you to other players.
+     * You may also need SteamVR installed, even though you don't need it running.
+6. Download FusionHelper onto your computer from [here](https://github.com/Lakatrazz/Fusion-Helper/releases/latest/).
+7. Launch FusionHelper while Steam is running, so that your BONELAB can connect to Steam servers.
+     * Having FusionHelper open is required every time you use the mod. However, you do *not* have to plug your Quest into the computer! It just has to be on the same WiFi network!
+8. Download the Fusion Content mod from mod.io (found [here](https://mod.io/g/bonelab/m/fusion-content)).
+     * Optionally, you can also download all of Fusion's official cosmetics from [here](https://mod.io/g/bonelab/m/fusion-cosmetics).
+     * If you are logged into the mod.io menu in-game, then simply clicking on the Fusion menu button will automatically download the content.
+9. You're ready to launch the game!
 
 ## Source Code Setup
 > NOTE: This is not for early access to unreleased versions! Its for contributing to the mod through bug fixes or new features!
