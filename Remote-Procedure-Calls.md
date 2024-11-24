@@ -35,6 +35,8 @@ RPC Variables are similar to RPC Events, except they allow you to sync state ins
 * On Variable Changed Holder
     * This UltEventHolder is invoked on all clients when the variable is changed. This allows you to get the latest value of the RPC Variable when it is updated.
 
+## Using the Variables
+
 In order to make full use out of RPC Variables, you can call the following functions:
 
 ![RPC Int Functions](https://i.imgur.com/rIxdxpa.png)
