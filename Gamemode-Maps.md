@@ -43,6 +43,25 @@ To add overrides, you can change the following fields:
 
 Once setup, as long as Gamemode Team Settings is in your map, your overrides should apply.
 
+# Gamemode Music Settings
+Most Gamemodes have music playing through their duration. If you would like to change the music, you can use Gamemode Music Settings.
+
+### Adding Gamemode Music Settings
+Similar to the other settings scripts, add the Gamemode Music Settings to an empty GameObject, then click "Add LifeCycleEvents". Once done, the script should look like this:
+
+![Music Setup](https://i.imgur.com/85LQ251.png)
+
+You may notice that each song override is a string. This is because the overrides reference the Barcode of a MonoDisc.
+
+If you do not know what a MonoDisc is, check out the [MarrowSDK Wiki.](https://github.com/StressLevelZero/MarrowSDK/wiki/MonoDiscs)
+
+To get the Barcode of a MonoDisc, you can select it in the AssetWarehouse. Then, you can copy it from the Barcode field:
+
+![MonoDisc Barcode](https://i.imgur.com/f99FD36.png)
+
+Once copied, you can paste it into your desired song override slot.
+After being setup, as long as the Gamemode Music Settings is in your map, your overrides should apply.
+
 # Gamemode Crate Spawners
 You may want weapons, items, or other props to spawn and despawn upon Gamemode start/stop.
 To achieve this functionality, you can use Gamemode Crate Spawners.
