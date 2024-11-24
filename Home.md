@@ -1,6 +1,6 @@
-# BONELAB: Fusion
-Welcome to the BONELAB-Fusion wiki!
-This page is currently lacking, but in the future will contain documentation for creating cosmetics, modules, gamemodes, and more.
+# Fusion
+Welcome to the Fusion wiki!
+This page contains information for project setup, Marrow SDK integration, documentation, and more!
 
 ## Installation
 ### PCVR (Steam, Meta PC)
