@@ -63,3 +63,17 @@ Next, make sure to make the following changes:
 ![Spawnable Settings](https://i.imgur.com/t8WjWBW.png)
 
 Once you have applied these changes, you are ready to pack your Pallet and use your Cosmetics!
+
+# Avatar Offsets
+Some avatars may have wild proportions that cause cosmetics to be offset incorrectly. To fix this, you can use the Avatar Cosmetic Point script. Let's look at it in the editor:
+
+![Avatar Cosmetic Point](https://i.imgur.com/w7f3Lkc.png)
+
+In order to use this script, simply add it to a GameObject under one of your Avatar's bones. The cosmetic will move with this GameObject.
+
+To adjust the script, you can change the following values:
+
+* Cosmetic Point
+     * This controls what Cosmetic point will be overridden. For example, if you select "HEAD", then all head cosmetics will move to that point.
+* Preview Cosmetic
+     * This won't affect anything in-game, but allows you to see how a Cosmetic would be positioned on this point. Simply select the Spawnable Crate of a Cosmetic and it will appear with a preview mesh.
