@@ -55,7 +55,7 @@ First, go back to your created Spawnable Crate:
 ![Spawnable Crate](https://i.imgur.com/Y2FfhSc.png)
 
 Next, make sure to make the following changes:
-* Set "Redacted" to True (This will prevent the Cosmetic from actually being spawnable)
+* Enable "Redacted" (This will prevent the Cosmetic from appearing in the Spawn Gun)
 * Add the following Tags:
      * Fusion
      * Cosmetic
