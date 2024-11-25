@@ -75,5 +75,5 @@ To adjust the script, you can change the following values:
 
 * Cosmetic Point
      * This controls what Cosmetic point will be overridden. For example, if you select "HEAD", then all head cosmetics will move to that point.
-* Preview Cosmetic
+* Preview Cosmetic (NOT CURRENTLY IMPLEMENTED)
      * This won't affect anything in-game, but allows you to see how a Cosmetic would be positioned on this point. Simply select the Spawnable Crate of a Cosmetic and it will appear with a preview mesh.
