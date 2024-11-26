@@ -39,4 +39,5 @@ Nope! It just needs to be in your steam library. It doesn't have to run.
 ## Is there documentation for the Fusion SDK?
 Yep! You can find docs on [this wiki](https://github.com/Lakatrazz/BONELAB-Fusion/wiki).
 
+## My question isn't on this page!
 For any further questions, you can contact me on discord under the username lakatrazz.
