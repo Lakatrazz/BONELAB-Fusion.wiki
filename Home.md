@@ -50,7 +50,7 @@ This page contains information for project setup, Marrow SDK integration, docume
 
 0. Make sure you have a copy of BONELAB with MelonLoader v0.6.6 installed, and ran at least once.
 
-![MelonLoader](https://i.imgur.com/Y4VoHZr.png)
+![MelonLoader](https://i.imgur.com/LR00WP9.png)
 
 1. Set the "BONELAB_DIR" environment variable to your BONELAB directory.
 You can either set it manually through the Windows control panel or through PowerShell with the command below.
