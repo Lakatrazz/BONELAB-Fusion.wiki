@@ -14,9 +14,10 @@ No, but you *can* build early versions of the mod from the source code. Keep in 
 
 ## What platforms are supported?
 Currently, the mod supports:
-     * Steam
-     * Meta PCVR
-     * Meta Standalone
+
+* Steam
+* Meta PCVR
+* Meta Standalone
 
 ## What happens if someone uses a mod that I don't have?
 If you are logged into mod.io in VoidG114 or BONELAB Hub, Fusion will attempt to download the mod. It can only download mods based on your download settings (file size limit, mature mods, mod blacklist, etc.)
