@@ -1,7 +1,7 @@
 Had an issue using Fusion? There may be a fix here!
 
 # General
-## Everytime I join a server, it says "Disconnected from Server!"
+### Everytime I join a server, it says "Disconnected from Server!"
 This means that Steam failed to establish a connection with the host. Common fixes are:
 
 * Checking your internet connection
@@ -10,10 +10,10 @@ This means that Steam failed to establish a connection with the host. Common fix
 * Restarting the game
 
 # Quest
-## I accidentally closed the firewall window when starting FusionHelper/the window never appeared. What do I do?
+### I accidentally closed the firewall window when starting FusionHelper/the window never appeared. What do I do?
 Go into Windows Firewall settings and manually allow FusionHelper and both private and public networks.
 
-## When I try to play Fusion, it says "Timed Out" or "Could not connect to FusionHelper."
+### When I try to play Fusion, it says "Timed Out" or "Could not connect to FusionHelper."
 This is caused by your Quest not having a connection to FusionHelper, which runs all the networking. Common causes:
 
 * Your Quest and PC not being on the same WiFi network
