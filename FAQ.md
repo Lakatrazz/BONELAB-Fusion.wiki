@@ -20,7 +20,7 @@ Currently, the mod supports:
 * Meta Standalone
 
 ## What happens if someone uses a mod that I don't have?
-If you are logged into mod.io in VoidG114 or BONELAB Hub, Fusion will attempt to download the mod. It can only download mods based on your download settings (file size limit, mature mods, mod blacklist, etc.)
+If you are logged into [mod.io](https://mod.io/g/bonelab) in VoidG114 or BONELAB Hub, Fusion will attempt to download the mod. It can only download mods based on your download settings (file size limit, mature mods, mod blacklist, etc.)
 
 ## Where can I see what is being worked on?
 You can see what is currently being worked on at the [trello page](https://trello.com/b/Z7jRDP4l/bonelab-fusion).
