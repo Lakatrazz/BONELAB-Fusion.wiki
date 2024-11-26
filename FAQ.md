@@ -6,6 +6,14 @@ Fusion is a multiplayer mod for BONELAB made by a main dev of BONEWORKS Entangle
 ## How may developers are there?
 One, but since the mod is open source, anyone can contribute!
 
+Aside from developers, there are a few people who consistently help:
+
+* AlexTheBaBa - Cosmetics, Machines, UI
+* Riggle - Cosmetics
+* 172 - Soundtrack
+
+For other credits, you can view them on the in-game info board in VoidG114.
+
 ## What levels can I play?
 Any level works in Fusion. For modded levels, they will load, but the level itself needs to sync its own events.
 
