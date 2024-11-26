@@ -7,7 +7,7 @@ This page contains information for project setup, Marrow SDK integration, docume
 1. Make sure that you are on BONELAB Patch #6.
      * This is currently the default version on all platforms ("none" on Steam, or "live" on Meta).
      * If the game has updated past this patch, then the mod will *not* work! In that case, please wait for the mod to update.
-2. Install MelonLoader v0.6.4+ onto your copy of BONELAB.
+2. Install MelonLoader v0.6.6+ onto your copy of BONELAB.
      * You can find installation instructions for MelonLoader [here](https://melonwiki.xyz/#/?id=automated-installation).
 3. Download Fusion from [here](https://thunderstore.io/c/bonelab/p/Lakatrazz/Fusion/).
      * Make sure to drag the LabFusion.dll file into your MelonLoader Mods folder (next to your game exe) and LabFusionUpdater.dll into your MelonLoader plugins folder (also next to your game exe).
@@ -48,7 +48,7 @@ This page contains information for project setup, Marrow SDK integration, docume
 
 > Credits to [BoneLib](https://github.com/yowchap/BoneLib/blob/main/COMPILATION.md) for originally using the environment variable.
 
-0. Make sure you have a copy of BONELAB with MelonLoader v0.6.4 installed, and ran at least once.
+0. Make sure you have a copy of BONELAB with MelonLoader v0.6.6 installed, and ran at least once.
 
 ![MelonLoader](https://i.imgur.com/Y4VoHZr.png)
 
