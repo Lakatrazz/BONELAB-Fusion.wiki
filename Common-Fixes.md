@@ -10,6 +10,9 @@ This means that Steam failed to establish a connection with the host. Common fix
 * Restarting the game
 
 # Quest
+### FusionHelper says it doesn't detect steam, but I have steam open!
+Run FusionHelper as administrator.
+
 ### I accidentally closed the firewall window when starting FusionHelper/the window never appeared. What do I do?
 Go into Windows Firewall settings and manually allow FusionHelper and both private and public networks.
 
