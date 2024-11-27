@@ -20,8 +20,6 @@ This page contains information for project setup, Marrow SDK integration, docume
 6. You're ready to launch the game!
 
 ### Standalone (Meta Quest 2, Meta Quest 3)
-> NOTE: The following install instructions are for the *next* Fusion update, v1.9.0. They do not currently apply, as Quest is not supported in older versions.
-
 1. Make sure that you are on BONELAB Patch #6.
      * This is currently the "live" version.
      * If the game has updated past this patch, then the mod will *not* work! In that case, please wait for the mod to update.
