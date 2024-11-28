@@ -81,3 +81,73 @@ If your mod only has Fusion as an optional dependency and not required, you can 
 ```
 
 This will make sure your mod loads fine without Fusion. Note that if you invoke Fusion code in your mod while Fusion isn't installed it will still error.
+
+# Module Message Handlers
+When you want to sync data, you'll need to send messages across the server. You can do this using the ModuleMessageHandler class.
+
+### Creating a ModuleMessageHandler
+To get started, create a new class that inherits from `LabFusion.SDK.Modules.ModuleMessageHandler`. Then, implement the HandleMessage method:
+
+```c#
+using LabFusion.SDK.Modules;
+
+public class MyModuleMessage : ModuleMessageHandler
+{
+    public override void HandleMessage(byte[] bytes, bool isServerHandled = false)
+    {
+    }
+}
+```
+
+Next, we're going to register the message handler in our module. Go to your OnModuleRegistered override, and invoke `LabFusion.SDK.Modules.ModuleMessageHandler.RegisterHandler<T>()`:
+
+```c#
+protected override void OnModuleRegistered()
+{
+    ModuleMessageHandler.RegisterHandler<MyModuleMessage>();
+}
+```
+
+Now that the message handler gets registered, we can start using it!
+
+### Sending a Module Message
+When sending a module message, you are going to want to create a FusionWriter to write data to. Then, you'll create a FusionMessage and send it using the `LabFusion.Network.MessageSender` class, like so:
+
+```c#
+using var writer = FusionWriter.Create();
+
+writer.Write("My String");
+
+using var message = FusionMessage.ModuleCreate<MyModuleMessage>(writer);
+
+MessageSender.SendToServer(NetworkChannel.Reliable, message);
+```
+
+The FusionWriter supports many data types that you can write. This includes the basic bool, int, string, float, but also arrays and other types.
+
+When creating the module message afterwards, you pass in the type of the module message as a generic, and the writer as a parameter. This will move all of the written data from the FusionWriter into the message.
+
+Finally, to send the message, you use the MessageSender class. In the example above, SendToServer is called, which sends the message directly to the current server. Anyone can send to the server (including the host!), but only the server can send to other clients.
+
+### Reading Received Data
+Now that the message has been sent, we need to read the sent data and run our own logic. First, move back to your ModuleMessageHandler's HandleMessage override. We're going to want to create a FusionReader to read the passed in byte array:
+
+```c#
+public override void HandleMessage(byte[] bytes, bool isServerHandled = false)
+{
+    using var reader = FusionReader.Create(bytes);
+
+    var value = reader.ReadString();
+
+    MelonLogger.Msg($"Received {value}!");
+
+    if (isServerHandled)
+    {
+        MessageSender.BroadcastMessageExceptSelf(NetworkChannel.Reliable, FusionMessage.ModuleCreate<MyModuleMessage>(bytes));
+    }
+}
+```
+
+In the example above, since we wrote a string, we also read back a string. Make sure that you do not read more than was written, or else an error will be thrown.
+
+Since the message was only sent to the server, we can check for `isServerHandled`. If this variable is true, the message was received on the server's end (this does not always apply to the host, as the host is treated as a separate client that can receive its own messages). When this is true, we can broadcast the message back to all of our clients so that they receive the message as well using `MessageSender.BroadcastMessageExceptSelf`. To recreate the message, we pass in `FusionMessage.ModuleCreate<T>` using the `bytes` array that was passed into the message.
