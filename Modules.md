@@ -77,7 +77,7 @@ If Fusion is missing and you include RegisterModule in the same method as the ch
 If your mod only has Fusion as an optional dependency and not required, you can add the following assembly attribute:
 
 ```c#
-[assembly: MelonInfo(typeof(ModuleMod), "Module Example", "1.0.0", "Lakatrazz")]
+[assembly: MelonOptionalDependencies("LabFusion")]
 ```
 
 This will make sure your mod loads fine without Fusion. Note that if you invoke Fusion code in your mod while Fusion isn't installed it will still error.
