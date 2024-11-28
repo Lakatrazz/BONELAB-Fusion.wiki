@@ -62,6 +62,21 @@ To get the Barcode of a MonoDisc, you can select it in the AssetWarehouse. Then,
 Once copied, you can paste it into your desired song override slot.
 After being setup, as long as the Gamemode Music Settings is in your map, your overrides should apply.
 
+# Gamemode Player Settings
+You may want to force a specific avatar or health on the players in your map. For this, you can use Gamemode Player Settings.
+
+### Adding Gamemode Player Settings
+First, add the Gamemode Player Settings script to an empty GameObject. Next, click "Add LifeCycleEvents". Once done, the script should look like this:
+
+![Player Setup](https://i.imgur.com/inEprHb.png)
+
+To add overrides, you can change the following fields:
+
+* Avatar Override
+     * This is an avatar Barcode that every player will be forced into when a Gamemode is running.
+* Vitality Override
+     * This is the vitality (health) that every player will have when a Gamemode is running.
+
 # Gamemode Crate Spawners
 You may want weapons, items, or other props to spawn and despawn upon Gamemode start/stop.
 To achieve this functionality, you can use Gamemode Crate Spawners.
