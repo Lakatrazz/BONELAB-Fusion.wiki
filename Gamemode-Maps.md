@@ -75,3 +75,14 @@ In order to add a Gamemode Crate Spawner, simply add the Gamemode Crate Spawner 
 
 Once done, this will automatically handle the Crate Spawner being spawned and despawned upon Gamemode start/stop.
 Also, the script should turn the Crate Spawner into Manual Mode, but if it doesn't, make sure that Manual Mode is on.
+
+# Death Triggers
+Although the SDK does not provide this functionality, Fusion has a script that allows you to create triggers that kill the player.
+This can be useful for areas you do not want players entering or killing the player when they fall out of bounds.
+
+To create a death trigger, just add the Death Trigger script to an object with a trigger collider, like so:
+
+![Death Trigger](https://i.imgur.com/EaHdTW0.png)
+
+Now when the player enters the trigger, the player will die.
+This only works while in a server, so it is not a suitable replacement for maps that don't require Fusion.
