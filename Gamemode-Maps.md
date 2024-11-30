@@ -20,7 +20,9 @@ In order to set the team of the marker, you can use the following buttons:
 * Set Team LavaGang
 * Set Team Sabrelake
 
-Note that when setting a specific team, the marker will still function for Gamemodes that don't use teams, such as regular Deathmatch. This means you do not need to duplicate your markers for Team Deathmatch and regular Deathmatch, or other Gamemodes that use spawn points.
+Note that when setting a specific Team, the marker will still function for Gamemodes that don't use Teams, such as regular Deathmatch. This means you do not need to duplicate your markers for Team Deathmatch and Deathmatch, or other Gamemodes that use spawn points.
+
+On the contrary, if you don't set a Team, that marker will function for all Teams. This can be useful for maps that have areas anyone should be able to spawn in.
 
 If making a custom Gamemode with the code SDK, you can copy your own BoneTag into the Team Tag field.
 
