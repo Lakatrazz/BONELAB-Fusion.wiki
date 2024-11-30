@@ -39,11 +39,11 @@ Here you can change all the main settings of your Cosmetic. The settings are:
 * Preview Icon
      * This is the icon that will be displayed in the BitMart to preview the Cosmetic.
 
-The Cosmetic Point is the most important, as it controls where your Cosmetic goes. The root transform will be moved to this position, but you can offset the mesh under the root however you like. For example:
+The Cosmetic Point is the most important, as it controls where your Cosmetic goes. When the Cosmetic Point is set, a preview of the player's body will appear. For example:
 
-![Hat Offset](https://i.imgur.com/y6ACs2f.png)
+![Hat Offset](https://i.imgur.com/tNjlsaC.png)
 
-The position shown is the point that will be on the top of the head (HEAD_TOP), but the actual hat is offset below so that it covers the full head.
+Setting the Cosmetic Point to "HEAD_TOP" will show the top of the player's head, allowing you to move the mesh to align correctly.
 
 After you have configured all your settings, you may move on to the next step.
 
