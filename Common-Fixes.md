@@ -10,6 +10,9 @@ This means that Steam failed to establish a connection with the host. Common fix
 * Restarting the game
 
 # Quest
+### I can't make servers/it says no servers found! (MacOS FusionHelper)
+Instead of running the app directly, go into the contents of the app, go into the MacOS folder, and run the Fusion Helper exec there. It will run the same program, but it will properly connect to Steam.
+
 ### FusionHelper says it doesn't detect steam, but I have steam open!
 Run FusionHelper as administrator.
 
