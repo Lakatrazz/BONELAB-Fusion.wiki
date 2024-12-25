@@ -9,6 +9,15 @@ This means that Steam failed to establish a connection with the host. Common fix
 * Logging out and back into Steam
 * Restarting the game
 
+### When I open the menu, every menu is showing at once?
+This is a very rare bug that only a few people have encountered, but some fixes are here:
+
+* Uninstalling all other mod.io mods (except Fusion Content/Cosmetics)
+* Reinstalling Fusion Content
+* Reinstalling the game
+
+If none of these fixed it, you may have to try a few times, as the issue is due to the game being unable to load the mod assets properly.
+
 # Quest
 ### I can't make servers/it says no servers found! (MacOS FusionHelper)
 Instead of running the app directly, go into the contents of the app, go into the MacOS folder, and run the Fusion Helper exec there. It will run the same program, but it will properly connect to Steam.
