@@ -85,9 +85,7 @@ This will make sure your mod loads fine without Fusion. Note that if you invoke 
 #### IMPORTANT
 If you ever include a reference to a method that loads Fusion types (such as a module method or a message) inside of a method called while Fusion isn't installed, even if this method is never invoked the mod will error!
 
-Because of this, you will need to add a second method that gets invoked which then invokes the Fusion method in order to prevent these type load errors.
-
-Alternatively to avoid this confusion, you can use delegates that the module hooks into that replace the single player version of your methods. This is much more recommended and easier to track.
+Because of this, it is recommended to instead use delegates that the module hooks into that replace the singleplayer version of your method with a multiplayer version. This can make it much easier to track and prevent accidental type load errors.
 
 # Module Message Handlers
 When you want to sync data, you'll need to send messages across the server. You can do this using the ModuleMessageHandler class.
