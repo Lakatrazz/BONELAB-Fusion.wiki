@@ -1,4 +1,10 @@
 Remote Procedure Calls are a standard method to allow you to call functions on other people's games. For Fusion, this lets you synchronize events in your mods, such as the beginning of an animation, a sound effect, and more. The marrow integration has multiple scripts that let you take advantage of this functionality.
+
+### IMPORTANT
+When using RPC Events, *never* put them on disabled GameObjects.
+They only initialize properly on Awake, which requires their GameObject to be enabled.
+If you try to use an RPC Event that is on a disabled GameObject, it's very likely that you will experience syncing issues!
+
 # RPC Event
 RPC Event is the most basic form of synchronization. Let's take a look at it in the editor:
 
