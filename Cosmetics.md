@@ -38,6 +38,7 @@ Here you can change all the main settings of your Cosmetic. The settings are:
      * This is the price in Bits that is needed to purchase the Cosmetic from the BitMart. Only necessary if Hidden in Shop is false.
 * Preview Icon
      * This is the icon that will be displayed in the BitMart to preview the Cosmetic.
+          * On the texture, make sure to turn off Generate Mipmaps. Otherwise, it may appear very low resolution due to the game's texture streaming.
 
 The Cosmetic Point is the most important, as it controls where your Cosmetic goes. When the Cosmetic Point is set, a preview of the player's body will appear. For example:
 
