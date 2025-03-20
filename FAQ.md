@@ -3,7 +3,7 @@ Had a question about Fusion? It may be answered here!
 ## What is Fusion?
 Fusion is a multiplayer mod for BONELAB made by a main dev of BONEWORKS Entanglement.
 
-## How may developers are there?
+## How many developers are there?
 One, but since the mod is open source, anyone can contribute!
 
 Aside from developers, there are a few people who consistently help:
