@@ -48,5 +48,12 @@ Nope! It just needs to be in your steam library. It doesn't have to run.
 ## Is there documentation for the Fusion SDK?
 Yep! You can find docs on [this wiki](https://github.com/Lakatrazz/BONELAB-Fusion/wiki).
 
+## Why don't you apply for SLZ?
+There are many reasons, but the major ones are:
+* I am too young, and I am still in school.
+* I live across the country.
+
+If you were thinking I should be hired to develop official multiplayer, this would not happen. SLZ is focusing on other aspects of Marrow before they go after something like multiplayer.
+
 ## My question isn't on this page!
 For any further questions, you can contact me on discord under the username lakatrazz. You can also join the [Fusion Discord server.](https://discord.gg/FmRGBgbc3N)
