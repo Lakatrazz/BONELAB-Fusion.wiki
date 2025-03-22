@@ -55,5 +55,13 @@ There are many reasons, but the major ones are:
 
 If you were thinking I should be hired to develop official multiplayer, this would not happen. SLZ is focusing on other aspects of Marrow before they go after something like multiplayer.
 
+## Why is Fusion dead?
+It's not! There's typically 10-20 lobbies active consistently on the weekends and 5-10 lobbies active on the weekdays.
+
+If you don't see any lobbies, then it's likely one of the following issues:
+* Your FusionHelper is connected improperly (Quest)
+* You aren't connected to Steam or it isn't open (PCVR)
+* Steam is down for maintenance (every Tuesday)
+
 ## My question isn't on this page!
-For any further questions, you can contact me on discord under the username lakatrazz. You can also join the [Fusion Discord server.](https://discord.gg/FmRGBgbc3N)
+For any further questions, you can contact me on discord under the username `lakatrazz`. You can also join the [Fusion Discord server.](https://discord.gg/FmRGBgbc3N)
