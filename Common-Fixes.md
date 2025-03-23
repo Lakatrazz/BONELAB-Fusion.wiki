@@ -5,6 +5,7 @@ Had an issue using Fusion? There may be a fix here!
 This means that Steam failed to establish a connection with the host. Common fixes are:
 
 * Checking your internet connection
+* Disable any active VPNs
 * Restarting your computer
 * Logging out and back into Steam
 * Restarting the game
