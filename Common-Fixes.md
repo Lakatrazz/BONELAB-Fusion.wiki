@@ -6,6 +6,7 @@ This means that Steam failed to establish a connection with the host. Common fix
 
 * Checking your internet connection
 * Disabling any active VPNs
+    * This also includes anything that would encrypt IPs and cause issues with Steamworks, such as Cloudflare WARP
 * Restarting your computer
 * Logging out and back into Steam
 * Restarting the game
