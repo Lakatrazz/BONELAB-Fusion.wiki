@@ -8,10 +8,13 @@ If you try to use an RPC Event that is on a disabled GameObject, it's very likel
 # RPC Event
 RPC Event is the most basic form of synchronization. Let's take a look at it in the editor:
 
-![RPC Event Script](https://i.imgur.com/BG5gJWy.png)
+![RPC Event Script](https://i.imgur.com/QonrHD2.png)
 
-* Target
-     * You can choose between either Server or Clients. When the event is activated, a message will be sent to the target. Only the server can send messages to the Clients, but anyone can send a message to the Server. Once they receive the message, the "On Event Received" UltEventHolder will activate.
+* Relay Type
+     * When the event is activated, a message will be relayed to this target. Once they receive the message, the "On Event Received" UltEventHolder will activate. The available relay types are:
+          * ToServer - Invokes the UltEvent on the host's game.
+          * ToClients - Invokes the UltEvent on every player's game.
+          * ToOtherClients - Invokes the UltEvent on every player's game except for the player invoking the UltEvent.
 * Channel
      * You can choose between the Reliable and Unreliable channels. By default the script is Reliable, which means it is guaranteed to be sent. This is good for important events that need to happen, such as an animation trigger. However, it requires extra bandwidth and performance. For events that are not as important, such as particle effects, sounds, or events called every frame, Unreliable is preferable. Unreliable does not guarantee the message will be sent and received.
 * Requires Ownership
