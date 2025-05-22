@@ -65,3 +65,5 @@ Currently, there are five RPC Variables:
 * RPC Vector3
 
 Once you take full advantage of these, you can create very powerful synced mods without ever exiting the Marrow SDK.
+
+If a player joins the game after a value has already been set on the variable, the value will be properly caught up for them. This includes static (scene) RPCVariables as well as RPCVariables on Marrow Entities.
