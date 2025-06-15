@@ -1,3 +1,5 @@
+# The following information is outdated for Fusion 1.10! It will be updated soon!
+
 Code mods can become very complex and are unlikely to perfectly sync in Fusion. As a solution, Fusion provides a Module system that allows you to create your own messages, Gamemodes, and more.
 
 Before getting started, make sure you understand [how to create a MelonLoader mod.](https://melonwiki.xyz/#/modders/quickstart?id=visual-studio-template)
