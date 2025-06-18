@@ -5,11 +5,8 @@ A necessity for these Gamemodes are specific Gamemode Markers. These act as the 
 
 Also, for items to be able to despawn and respawn upon Gamemode start/stop, Gamemode Crate Spawners are extremely important. More information about Gamemode Crate Spawners is [on the wiki.](Gamemode-Maps#gamemode-crate-spawners)
 
-# Entangled
-No extra scripts are required for this Gamemode!
-
-# Hide and Seek
-No extra scripts are required for this Gamemode!
+# Entangled, Hide and Seek
+No extra scripts are required for these Gamemodes!
 
 # Smash Bones
 A necessity for Smash Bones are teamless Gamemode Markers. These act as the random spawn points for players on Gamemode start as well as upon death. Also, Spectator Gamemode Markers are important for contestants who have run out of stocks to respawn in a Spectator room. More information about Gamemode Markers is [on the wiki.](Gamemode-Maps#gamemode-markers)
