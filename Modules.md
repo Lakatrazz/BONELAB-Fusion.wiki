@@ -99,7 +99,9 @@ To embed an assembly (or any file), place the file somewhere within the project 
 
 TIP: To remove the process of having to copy over your module DLL every time you build a new version, you can create a Post-build event that copies it for you, like so:
 
-`xcopy /y /d "$(ProjectDir)$(OutDir)$(AssemblyName).dll" "$(ProjectDir)..\MyResourceFolder"`
+```
+xcopy /y /d "$(ProjectDir)$(OutDir)$(AssemblyName).dll" "$(ProjectDir)..\MyResourceFolder"
+```
 
 Replace `MyResourceFolder` with the path to where you will be storing the DLL. Now when you build your module, it will copy it to that folder!
 
