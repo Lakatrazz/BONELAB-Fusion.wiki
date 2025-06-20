@@ -74,6 +74,8 @@ The FindMelon check above makes sure that Fusion is loaded before attempting to 
 If Fusion is missing and you include RegisterModule in the same method as the check, MelonLoader will throw a TypeLoadException.
 
 ### Optional Dependency
+> LemonLoader does not support optional dependencies yet! If you want your mod to work on Android without Fusion, please use the embedded assembly approach below!
+
 If your mod only has Fusion as an optional dependency and not required, you can add the following assembly attribute:
 
 ```c#
@@ -86,6 +88,98 @@ This will make sure your mod loads fine without Fusion. Note that if you invoke 
 If you ever include a reference to a method that loads Fusion types (such as a module method or a message) inside of a method called while Fusion isn't installed, even if this method is never invoked the mod will error!
 
 Because of this, it is recommended to instead use delegates that the module hooks into that replace the singleplayer version of your method with a multiplayer version. This can make it much easier to track and prevent accidental type load errors.
+
+### Embedded Assembly
+A safer alternative to optional dependencies is having your module be contained in a separate DLL file embedded into your mod. That way, you know for sure that all of your module code is separate and loaded only when Fusion is installed. However, it takes more effort to set up.
+
+#### Creating an Embedded Resource
+To embed an assembly (or any file), place the file somewhere within the project (I prefer to create a separate "resources" folder). Then, open the file's properties, and change "Build Action" to "Embedded resource", like so:
+
+![Embedded Resource](https://i.imgur.com/a5iXM6f.png)
+
+TIP: To remove the process of having to copy over your module DLL every time you build a new version, you can create a Post-build event that copies it for you, like so:
+
+`xcopy /y /d "$(ProjectDir)$(OutDir)$(AssemblyName).dll" "$(ProjectDir)..\MyResourceFolder"`
+
+Replace `MyResourceFolder` with the path to where you will be storing the DLL. Now when you build your module, it will copy it to that folder!
+
+#### Loading the Embedded Assembly
+To make loading embedded assemblies quicker, I have created a helper class that you can paste into your mod:
+
+```c#
+using System;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+
+public static class EmbeddedResource
+{
+    public static byte[] LoadBytesFromAssembly(Assembly assembly, string name)
+    {
+        string[] manifestResources = assembly.GetManifestResourceNames();
+
+        if (!manifestResources.Contains(name))
+        {
+            return null;
+        }
+
+        using Stream str = assembly.GetManifestResourceStream(name);
+        using MemoryStream memoryStream = new();
+
+        str.CopyTo(memoryStream);
+
+        return memoryStream.ToArray();
+    }
+
+    public static Assembly LoadAssemblyFromAssembly(Assembly assembly, string name)
+    {
+        var rawAssembly = LoadBytesFromAssembly(assembly, name);
+
+        if (rawAssembly == null)
+        {
+            return null;
+        }
+
+        return Assembly.Load(rawAssembly);
+    }
+}
+```
+
+By calling `LoadAssemblyFromAssembly` with the assembly of your mod and the path to the embedded assembly (ex. `MyMod.resources.MyModule.dll`), you will load the embedded assembly from memory.
+
+#### Loading the Module
+Before loading the module, lets create a ModuleLoader class in our module assembly:
+
+```c#
+using LabFusion.SDK.Modules;
+
+namespace MyNamespace;
+
+public static class ModuleLoader
+{
+    public static void LoadModule()
+    {
+        ModuleManager.RegisterModule<MyModule>();
+    }
+}
+```
+
+Finally, we can replace the old LoadModule method in OnInitializeMelon with reflection:
+
+```c#
+public override void OnInitializeMelon()
+{
+    if (FindMelon("LabFusion", "Lakatrazz") != null)
+    {
+        EmbeddedResource.LoadAssemblyFromAssembly(Assembly.GetExecutingAssembly(), "MyMod.resources.MyModule.dll")
+            .GetType("MyNamespace.ModuleLoader")
+            .GetMethod("LoadModule")
+            .Invoke(null, null);
+    }
+}
+```
+
+Now, the module is loaded entirely separate from your mod, and there will be no more dependency errors!
 
 # Module Message Handlers
 When you want to sync data, you'll need to send messages across the server. You can do this using the ModuleMessageHandler class.
