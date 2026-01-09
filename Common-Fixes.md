@@ -10,6 +10,7 @@ This means that Steam failed to establish a connection with the host. Common fix
 * Restarting your computer
 * Logging out and back into Steam
 * Restarting the game
+* Restarting your router and/or modem
 
 ### When I open the menu, every menu is showing at once?
 This is a very rare bug that only a few people have encountered, but some fixes are here:
