@@ -24,9 +24,7 @@ If none of these fixed it, you may have to try a few times, as the issue is due 
 ### Spawn Guns/Nimbus Guns/Magazines despawn, so I can't use them!
 These items are despawned automatically after a certain period of time due to them commonly cluttering and lagging lobbies.
 
-However, you do not need to use the spawn gun that comes with the level, as you can unlock the spawn gun in your menu in base game BONELAB after completing the game.
-
-Also, items that are holstered, held, or being interacted with will not despawn.
+Items that are spawned by the level, holstered, held, or being interacted with will not despawn.
 
 ### Items spawned using BoneMenu/other are not syncing!
 Only specific types of spawning are manually synced due to performance and stability reasons.
