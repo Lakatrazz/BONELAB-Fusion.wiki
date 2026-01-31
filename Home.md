@@ -10,7 +10,7 @@ This page contains information for project setup, Marrow SDK integration, docume
 2. Install MelonLoader v0.7.0 onto your copy of BONELAB.
      * You can find installation instructions for MelonLoader [here](https://melonwiki.xyz/#/?id=automated-installation).
 3. Download Fusion from [here](https://thunderstore.io/c/bonelab/p/Lakatrazz/Fusion/).
-     * Make sure to drag the LabFusion.dll file into your MelonLoader Mods folder (next to your game exe) and LabFusionUpdater.dll into your MelonLoader plugins folder (also next to your game exe).
+     * Make sure to drag the LabFusion.dll file into your MelonLoader Mods folder (next to your game exe). If you want Fusion to automatically update, download LabFusionUpdater.dll from the [GitHub release](https://github.com/Lakatrazz/BONELAB-Fusion/releases/latest) and drag it into your MelonLoader plugins folder (also next to your game exe).
 4. Make sure that you have Steam installed and running, as well as logged in.
      * This is required for the mod, even on Oculus PC, as the mod uses Steam Networking to connect you to other players.
      * You may also need SteamVR installed, even though you don't need it running.
@@ -24,7 +24,7 @@ This page contains information for project setup, Marrow SDK integration, docume
 2. Install LemonLoader onto your copy of BONELAB.
      * You can find installation instructions for LemonLoader [here](https://github.com/LemonLoader/MelonLoader/wiki/Installation).
 3. Download Fusion from [here](https://thunderstore.io/c/bonelab/p/Lakatrazz/Fusion/).
-     * Make sure to drag the LabFusion.dll file into your LemonLoader Mods folder and LabFusionUpdater.dll into your LemonLoader plugins folder.
+     * Make sure to drag the LabFusion.dll file into your LemonLoader Mods folder. If you want Fusion to automatically update, download LabFusionUpdater.dll from the [GitHub release](https://github.com/Lakatrazz/BONELAB-Fusion/releases/latest) and drag it into your LemonLoader plugins folder.
 4. Make sure you have a suitable laptop, Mac, PC, or other computer.
      * This computer does not have to be VR ready, or even perform well. As long as it can connect to the internet, it *should* work.
 5. Make sure that you have Steam installed and running on this computer, as well as logged in.
