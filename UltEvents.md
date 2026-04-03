@@ -20,6 +20,10 @@ The script also has values you can check from your own UltEvent. This includes t
      * Returns True if the user is currently in a server, False otherwise.
 * Is Host
      * Returns True if the user is the host of the server, False otherwise.
+* Get Server Name
+     * Returns a string of the current server name, or null if there is no server.
+* Get Player Count
+     * Returns the number of players in the current server, including yourself. If there is no server, it will return zero.
 
 You can also use these bools in [UltEvent conditional statements](https://lava-pals.github.io/bl-unofficial-docs/guides/ultevents/essentials/Conditional-Statements) for more advanced logic.
 
